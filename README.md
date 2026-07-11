@@ -27,13 +27,14 @@
 
 ---
 
-Pepys is a web app that turns any recording into clean, editable text. Named after the diarist Samuel Pepys, it is built for people who just want an accurate transcript without a monthly bill: upload a file, get text back, then edit, summarize, translate, or export it however you need. There is nothing to install – it runs at [pepys.co](https://pepys.co).
+Pepys is a web app that turns any recording into clean, editable text. Named after the diarist Samuel Pepys, it is built for people who just want an accurate transcript without a monthly bill: upload a file or paste a link, get text back, then edit, summarize, translate, or export it however you need. There is nothing to install – it runs at [pepys.co](https://pepys.co).
 
 This README doubles as a short, practical guide to transcription – how to do it, which export format to reach for, and the vocabulary worth knowing.
 
 ## Contents
 
 - [How to transcribe (the quick way)](#how-to-transcribe-audio-or-video-the-quick-way)
+- [Transcribe straight from a link](#transcribe-straight-from-a-link)
 - [Features](#features)
 - [Export-format cheat-sheet](#export-format-cheat-sheet)
 - [Transcription glossary](#transcription-glossary)
@@ -48,7 +49,7 @@ This README doubles as a short, practical guide to transcription – how to do i
 
 > **In short:** Open [pepys.co](https://pepys.co), drop in an audio or video file, and Pepys auto-detects the language and transcribes it. Then review, ask questions, translate, or export. Your first 60 minutes are free, no credit card.
 
-1. **Open [pepys.co](https://pepys.co) and add a file.** Audio or video, a short clip or a long recording.
+1. **Open [pepys.co](https://pepys.co) and add a file – or paste a link.** Audio or video, a short clip or a long recording, or a URL from YouTube, TikTok, Instagram, or a podcast.
 2. **Pepys detects the language and transcribes.** 99+ languages with automatic detection – nothing to configure.
 3. **Review in the workspace.** Speaker labels ("who said what"), clean or verbatim text, and optional word-level timestamps.
 4. **Summarize, ask, or translate.** Get an AI summary, chat with your transcript via [Ask](https://pepys.co/ask), or deliver it in another language with subtitles preserved.
@@ -63,6 +64,21 @@ This README doubles as a short, practical guide to transcription – how to do i
   </a>
   <br><sub>The transcript workspace: speaker labels, clean or verbatim text, and one-click exports.</sub>
 </div>
+
+## Transcribe straight from a link
+
+No file to hunt down. Paste a URL and Pepys pulls the audio and transcribes it – ideal for social clips and podcast episodes you never had a file for.
+
+| Paste a link from… | Go straight to |
+| --- | --- |
+| **YouTube** (videos and Shorts) | [YouTube transcript](https://pepys.co/tools/youtube-transcript) |
+| **TikTok** | [TikTok transcript](https://pepys.co/tools/tiktok-transcript) |
+| **Instagram** (Reels and video) | [Instagram reel transcript](https://pepys.co/tools/instagram-reel-transcript) |
+| **Facebook** (videos and Reels) | [Facebook video transcript](https://pepys.co/tools/facebook-video-transcript) |
+| **Apple Podcasts** | [Apple Podcasts transcript](https://pepys.co/tools/apple-podcast-transcript) |
+| **Spotify** and any podcast RSS feed | [Podcast transcript](https://pepys.co/tools/podcast-transcript) |
+
+You can also paste a direct link to an audio or video file. Prefer to upload? That works too – drop in any file instead.
 
 ## Features
 
@@ -210,6 +226,9 @@ TXT, Markdown, DOCX, PDF, SRT, VTT, and JSON.
 
 **What files can I transcribe?**
 Both audio and video, including long recordings.
+
+**Can I transcribe from a YouTube or podcast link?**
+Yes. Paste a URL from YouTube, TikTok, Instagram, Facebook, Apple Podcasts, or Spotify (and podcast RSS feeds), and Pepys fetches the audio and transcribes it – no download needed.
 
 **Is there an app to install?**
 No. Pepys is a web app – it runs at [pepys.co](https://pepys.co), with nothing to install.
