@@ -44,6 +44,7 @@ This README doubles as a short, practical guide to transcription – how to do i
 - [Clean or verbatim, in any language](#clean-or-verbatim-in-any-language)
 - [Pricing](#pricing--pay-once-use-anytime)
 - [FAQ](#faq)
+- [The Talk Type podcast](#the-talk-type-podcast)
 - [Links](#links)
 
 ## How to transcribe audio or video (the quick way)
@@ -243,6 +244,10 @@ No. Pepys is a web app – it runs at [pepys.co](https://pepys.co), with nothing
 **Does Pepys have an MCP server?**
 Yes. Connect Claude, ChatGPT, or Cursor to `https://pepys.co/api/mcp` (OAuth, no API key) or run `npx pepys-mcp`, and the agent transcribes on its own. See [pepys.co/mcp](https://pepys.co/mcp).
 
+## The Talk Type podcast
+
+Pepys makes a podcast too: **[Talk Type](https://pepys.co/podcast)** – short episodes on transcription, audio, and getting the spoken word onto the page. Listen on [Apple Podcasts](https://podcasts.apple.com/us/podcast/talk-type/id6789291577) or [Spotify](https://open.spotify.com/show/033NIfISDu4q3O1qP2JrFH), or read the time-synced transcripts at [pepys.co/podcast](https://pepys.co/podcast).
+
 ## Links
 
 - **Try it:** [pepys.co](https://pepys.co)
@@ -254,6 +259,7 @@ Yes. Connect Claude, ChatGPT, or Cursor to `https://pepys.co/api/mcp` (OAuth, no
 - **Analyze:** [pepys.co/analyze](https://pepys.co/analyze)
 - **MCP for AI agents:** [pepys.co/mcp](https://pepys.co/mcp)
 - **Developer API:** [pepys.co/developers](https://pepys.co/developers)
+- **Podcast (Talk Type):** [pepys.co/podcast](https://pepys.co/podcast) · [Apple](https://podcasts.apple.com/us/podcast/talk-type/id6789291577) · [Spotify](https://open.spotify.com/show/033NIfISDu4q3O1qP2JrFH)
 
 ---
 
