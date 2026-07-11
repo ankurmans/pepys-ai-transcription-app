@@ -35,6 +35,7 @@ This README doubles as a short, practical guide to transcription – how to do i
 
 - [How to transcribe (the quick way)](#how-to-transcribe-audio-or-video-the-quick-way)
 - [Transcribe straight from a link](#transcribe-straight-from-a-link)
+- [For AI agents (MCP)](#for-ai-agents-mcp)
 - [Features](#features)
 - [Export-format cheat-sheet](#export-format-cheat-sheet)
 - [Transcription glossary](#transcription-glossary)
@@ -79,6 +80,12 @@ No file to hunt down. Paste a URL and Pepys pulls the audio and transcribes it �
 | **Spotify** and any podcast RSS feed | [Podcast transcript](https://pepys.co/tools/podcast-transcript) |
 
 You can also paste a direct link to an audio or video file. Prefer to upload? That works too – drop in any file instead.
+
+## For AI agents (MCP)
+
+Pepys runs an [MCP server](https://pepys.co/mcp), so AI agents – Claude, ChatGPT, Cursor, and any Model Context Protocol client – can transcribe on their own. Point a connector at `https://pepys.co/api/mcp` (OAuth sign-in, no API key), or run `npx pepys-mcp` locally with an API key.
+
+The agent gets the same capabilities as the app: transcribe a file or a pasted link, speaker diarization, correctly-timed SRT/VTT export, whole-podcast-feed batch, and search across a transcript. See the [MCP server page](https://pepys.co/mcp) or the [developer docs](https://pepys.co/developers).
 
 ## Features
 
@@ -233,6 +240,9 @@ Yes. Paste a URL from YouTube, TikTok, Instagram, Facebook, Apple Podcasts, or S
 **Is there an app to install?**
 No. Pepys is a web app – it runs at [pepys.co](https://pepys.co), with nothing to install.
 
+**Does Pepys have an MCP server?**
+Yes. Connect Claude, ChatGPT, or Cursor to `https://pepys.co/api/mcp` (OAuth, no API key) or run `npx pepys-mcp`, and the agent transcribes on its own. See [pepys.co/mcp](https://pepys.co/mcp).
+
 ## Links
 
 - **Try it:** [pepys.co](https://pepys.co)
@@ -242,6 +252,8 @@ No. Pepys is a web app – it runs at [pepys.co](https://pepys.co), with nothing
 - **Transcribe by industry:** [pepys.co/transcribe](https://pepys.co/transcribe)
 - **Ask your transcript:** [pepys.co/ask](https://pepys.co/ask)
 - **Analyze:** [pepys.co/analyze](https://pepys.co/analyze)
+- **MCP for AI agents:** [pepys.co/mcp](https://pepys.co/mcp)
+- **Developer API:** [pepys.co/developers](https://pepys.co/developers)
 
 ---
 
